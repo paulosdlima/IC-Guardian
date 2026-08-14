@@ -1,0 +1,68 @@
+# ==========================================
+# IC Guardian - arquivos que NÃO vão para Git
+# ==========================================
+
+# Credenciais / configuração local
+.env
+.env.local
+.env.*
+!.env.exemplo
+!.env.example
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# Cache / testes
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Bancos e dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos temporários / backups
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# IDEs
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Build / distribuição Python
+build/
+dist/
+*.egg-info/
+
+# Segredos / certificados / chaves
+*.pem
+*.key
+*.pfx
+*.p12
